@@ -1,6 +1,6 @@
 # List of spells
 
-### Teleport
+## Teleport
 
 [image here]
 
@@ -11,6 +11,10 @@
 
 #### Can be found in [loottables] 
 
-### Speed
+## Speed
 
-### Fertility
+## Fertility
+
+## Fireball
+
+## Time Warp
