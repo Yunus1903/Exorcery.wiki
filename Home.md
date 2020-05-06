@@ -3,6 +3,7 @@
 * [Items](./Items)
 * [Spells](./Spells)
 
+***
 
 ### For developers
 * [API](./API)
